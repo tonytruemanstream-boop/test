@@ -1,0 +1,3 @@
+repo:
+  branch_template: "factory/{linear_id}-w{wave}/{slug}"
+  merge: squash
